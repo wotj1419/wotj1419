@@ -1,4 +1,4 @@
-## Hi there 👋
+## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Coiny&size=50&pause=1000&color=FFD700&background=3B6594&width=1000&height=70&center=true&vCenter=true&lines=Hello%2C+World!+I'm+JAESEO)](https://git.io/typing-svg)
 
 <!--
 **wotj1419/wotj1419** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
